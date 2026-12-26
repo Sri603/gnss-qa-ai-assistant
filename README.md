@@ -14,6 +14,18 @@ Reviewing raw GNSS survey logs for multipath spikes, float solutions, and low sa
 ## QGIS Verification Output
 ![QGIS QA Verification Map](screenshots/qgis_qa_map.png)
 
+## Sample AI QA Report Preview
+- **Total Points:** 12 | **Passed:** 8 (66.7%) | **Failed:** 4 (33.3%)
+
+| Point ID | Timestamp (UTC) | Fix Status | Sats / HDOP | Accuracies (H / V) | Likely Field Cause |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **P004** | 09:04:30 | `RTK_FLOAT` | 9 / 1.8 | 0.185 m / 0.310 m | Correction Link Disruption / Latency |
+| **P006** | 09:07:30 | `RTK_FIX` | 7 / 2.6 | 0.092 m / 0.145 m | Partial Overhead Obstruction |
+| **P008** | 09:10:30 | `SINGLE` | 5 / 3.4 | 1.420 m / 2.150 m | Severe Sky Obstruction & Datalink Loss |
+| **P010** | 09:13:30 | `RTK_FIX` | 13 / 2.2 | 0.068 m / 0.110 m | Multipath & Poor Constellation Geometry |
+
+See the full report in [`output/qa_report.md`](output/qa_report.md).
+
 ## How to Run
 ```bash
 pip install -r requirements.txt
